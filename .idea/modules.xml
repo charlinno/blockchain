@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/tp.iml" filepath="$PROJECT_DIR$/.idea/tp.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/evalBlockchain.iml" filepath="$PROJECT_DIR$/.idea/evalBlockchain.iml" />
     </modules>
   </component>
 </project>

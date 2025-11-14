@@ -8,7 +8,6 @@ import "./Phase2.sol";
 
 contract Phase4 {
     address public admin;
-    address public superAdmin;
     bool public isActive = false;
 
     Phase1 public phase1;
@@ -22,16 +21,15 @@ contract Phase4 {
         admin = _admin;
         phase1 = Phase1(phase1Address);
         phase3 = Phase3(phase3Address);
-        superAdmin = Phase2.superAdmin();
     }
 
     function start() public {
-        require(msg.sender == admin || msg.sender == superAdmin, "Il faut etre admin");
+        require(msg.sender == admin, "Il faut etre admin");
         isActive = true;
     }
 
     function stop() public {
-        require(msg.sender == admin || msg.sender == superAdmin, "Il faut etre admin");
+        require(msg.sender == admin, "Il faut etre admin");
         isActive = false;
     }
 

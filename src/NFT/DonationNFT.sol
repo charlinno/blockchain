@@ -27,7 +27,7 @@ contract DonationNFT is ERC721 {
         tokenCounter++;
     }
 
-    function tokenURI(uint256 tokenId) public override returns (string memory) {
+    function tokenURI(uint256 tokenId) public view override returns (string memory) {
         return "";
     }
 }

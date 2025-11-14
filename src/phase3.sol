@@ -6,7 +6,6 @@ import "./Phase1.sol";
 import "./Phase2.sol";
 
 contract Phase3 {
-    address public superAdmin;
     address public admin;
     bool public isActive = false;
 
@@ -32,16 +31,15 @@ contract Phase3 {
         admin = _admin;
         phase1 = Phase1(phase1Address);
         nft = VotingNFT(nftAddress);
-        superAdmin = Phase2.superAdmin();
     }
 
     function start() public {
-        require(msg.sender == admin || msg.sender == superAdmin, "Il faut etre admin");
+        require(msg.sender == admin, "Il faut etre admin");
         isActive = true;
     }
 
     function stop() public {
-        require(msg.sender == admin || msg.sender == superAdmin, "Il faut etre admin");
+        require(msg.sender == admin, "Il faut etre admin");
         isActive = false;
     }
 
